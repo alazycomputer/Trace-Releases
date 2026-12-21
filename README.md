@@ -2,11 +2,13 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Trace for Windows x64](https://github.com/alazycomputer/Trace-Releases/releases)**
+**[Download Trace v0.32 for Windows x64](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.32/Trace-Windows-x64-0.32.zip)** · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.32) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+
+This beta is portable. There is no signed Windows Setup installer for v0.32 yet. The signed update list verifies downloads inside Trace. It does not provide a Windows publisher signature for the executable.
 
 ## Get started
 
-1. Pick the newest release and download the **Trace-Windows-x64** ZIP from Assets. The GitHub-generated source archives contain only release information.
+1. Download the **Trace-Windows-x64** ZIP. The GitHub-generated source archives contain only release information.
 2. Extract the ZIP to a writable folder. Open **TraceNotes.exe**. Windows x64 and the Microsoft Edge WebView2 Runtime are required.
 3. Start with an empty workspace or explore the sample studio. Open the included Quick Start guide for shortcuts, privacy details and backup instructions.
 
