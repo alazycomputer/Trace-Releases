@@ -2,15 +2,23 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.33/Trace-Setup-0.33-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.33/Trace-Setup-0.33-x64-unsigned.exe.sha256)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Setup-0.34-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Setup-0.34-x64-unsigned.exe.sha256)
 
 > **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
 Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.33/Trace-Windows-x64-0.33.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.33) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Windows-x64-0.34.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.34) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-### New in v0.33
+### New in v0.34
+
+- **Download progress** shows the percentage, downloaded and total size, remaining data, recent speed and estimated time. You can cancel before installation.
+- **Install now** appears after package verification. Trace saves open notes and checks a local recovery backup before closing. If saving or backup verification fails, the app stays open.
+- **Automatic restart** opens the new version. If startup fails, the updater attempts to restore the previous app files.
+
+These controls apply to updates started from v0.34 onward. Earlier builds use their existing installer. Find the new recovery files in the **Backups → Updates** folder under the local Trace data folder. Open **Settings → Backup & sync → Restore** to review one. The backups contain ordinary notes and images, so keep them private. Locked notes retain their encryption.
+
+### OneDrive and reminders in v0.33
 
 - Press Enter before a reminder or link to keep it on the original line. Drag the grip to move it deliberately.
 - In **Settings → Reminders**, set different times for Today, Tomorrow and This Evening. Existing reminders keep their times.
