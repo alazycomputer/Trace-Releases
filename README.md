@@ -2,11 +2,15 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Trace v0.32 for Windows x64](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.32/Trace-Windows-x64-0.32.zip)** · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.32) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.32/Trace-Setup-0.32-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.32/Trace-Setup-0.32-x64-unsigned.exe.sha256)
 
-This beta is portable. There is no signed Windows Setup installer for v0.32 yet. The signed update list verifies downloads inside Trace. It does not provide a Windows publisher signature for the executable.
+> **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
-## Get started
+Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
+
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.32/Trace-Windows-x64-0.32.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.32) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+
+## Portable setup
 
 1. Download the **Trace-Windows-x64** ZIP. The GitHub-generated source archives contain only release information.
 2. Extract the ZIP to a writable folder. Open **TraceNotes.exe**. Windows x64 and the Microsoft Edge WebView2 Runtime are required.
