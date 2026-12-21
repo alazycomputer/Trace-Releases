@@ -2,15 +2,24 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Setup-0.34-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Setup-0.34-x64-unsigned.exe.sha256)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Setup-0.35-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Setup-0.35-x64-unsigned.exe.sha256)
 
 > **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
 Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.34/Trace-Windows-x64-0.34.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.34) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Windows-x64-0.35.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.35) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-### New in v0.34
+### New in v0.35
+
+**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.35 before editing again. The first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
+
+- Notes, images, thumbnails, settings and previous note revisions use automatic Windows profile encryption. There is no new password, account or key to enter.
+- Use Backup & sync to move data between PCs. Copying the local Library directory alone does not transfer Windows protection.
+- **Anyone with your synced folder or a portable .trace backup can open ordinary notes.** Transfer files carry their own decoding information. They provide no access control against someone with the files. Keep folders private and use Locked Notes for sensitive material. Existing lock credentials are unchanged.
+- Existing exports, older cloud versions and files linked outside Trace can remain readable. Earlier backup formats are still supported for import.
+
+### Updates in v0.34
 
 - **Download progress** shows the percentage, downloaded and total size, remaining data, recent speed and estimated time. You can cancel before installation.
 - **Install now** appears after package verification. Trace saves open notes and checks a local recovery backup before closing. If saving or backup verification fails, the app stays open.
