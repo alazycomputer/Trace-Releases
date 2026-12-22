@@ -2,15 +2,21 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.42/Trace-Setup-0.42-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.42/Trace-Setup-0.42-x64-unsigned.exe.sha256)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe.sha256)
 
 > **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
 Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.42/Trace-Windows-x64-0.42.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.42) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.43) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-### New in v0.42
+### New in v0.43
+
+- **Turn from either lower corner.** Click or tap the right corner for the next note or the left for the previous one. Drag inward to see the sheet beneath it. The outer edge still resizes the window.
+- **Flick to finish.** On a slow pull, release past halfway to turn the page or release early to return. A fast pull toward either end nudges the spring in that direction. The sheet settles at one end every time.
+- **Steadier finish.** The revealed sheet stays visible while the new editor takes over. Stray trackpad motion immediately after a manual turn no longer starts another one.
+
+### Also available from v0.42
 
 - **See the page underneath.** Scroll on a stack’s top bar to uncover the next or previous note as the top sheet lifts. A locked page shows only its lock cover.
 - **Smoother wheel turns.** The paper glides between wheel steps and responds to small scrolling movements. Reverse to pull the sheet back or pause to cancel. Choose wheel travel under **Settings → Floating notes → Stacked notes**.
@@ -49,7 +55,7 @@ Quit Trace from the system tray before running Setup. Choose the optional deskto
 - **Discover unused tools.** Open the lightbulb, search the tips and save an example and its steps as a new note. Dismiss individual suggestions or turn them off in Appearance.
 - **Install downloaded updates.** After verification, About keeps Install now available. Trace rechecks saved downloads after restart. Retry verification reuses the saved ZIP when Windows temporarily blocks access.
 
-If your previous build keeps returning to Download update, quit Trace from the tray and run the v0.42 Setup linked above once. Back up your notes first.
+If your previous build keeps returning to Download update, quit Trace from the tray and run the v0.43 Setup linked above once. Back up your notes first.
 
 ### Library and lock controls from v0.36
 
@@ -59,7 +65,7 @@ If your previous build keeps returning to Download update, quit Trace from the t
 
 ### Upgrading your library
 
-**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.42 before editing again. When upgrading from v0.34 or earlier, the first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
+**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.43 before editing again. When upgrading from v0.34 or earlier, the first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
 
 - Notes, images, thumbnails, settings and previous note revisions use automatic Windows profile encryption. There is no new password, account or key to enter.
 - Use Backup & sync to move data between PCs. Copying the local Library directory alone does not transfer Windows protection.
