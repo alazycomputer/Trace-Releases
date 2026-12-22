@@ -1,111 +1,111 @@
-# Trace for Windows
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/banner.png" width="100%" alt="Trace for Windows. Keep the details in sight. Float notes, sketches and checklists over the apps you work in.">
+</p>
 
-Keep notes, checklists, sketches and reference images beside your work.
+<p align="center">
+  <strong>Windows&nbsp;x64 &nbsp;·&nbsp; v0.43&nbsp;beta &nbsp;·&nbsp; Works&nbsp;offline &nbsp;·&nbsp; No&nbsp;account&nbsp;required</strong>
+</p>
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe.sha256)
+<p align="center">
+  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/windows.svg" height="48" alt="Download for Windows, x64 unsigned beta installer"></a>
+  &nbsp;
+  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/portable.svg" height="48" alt="Download the portable ZIP"></a>
+</p>
 
-> **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
+<p align="center">
+  <a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.43">Release&nbsp;notes</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe.sha256">Installer&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip.sha256">ZIP&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases">All&nbsp;versions</a>
+</p>
 
-Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
+> **Unsigned beta** — The Windows app and installer are unsigned. Windows may show “Unknown publisher” or a SmartScreen warning. Trace verifies a signed list for in-app updates.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.43) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+## From site to studio
 
-### New in v0.43
+You’re checking a door detail. The height is in yesterday’s notes, the finish is in a photo, and the contractor needs an answer by three. **Trace keeps all three beside the drawing.**
 
-- **Turn from either lower corner.** Click or tap the right corner for the next note or the left for the previous one. Drag inward to see the sheet beneath it. The outer edge still resizes the window.
-- **Flick to finish.** On a slow pull, release past halfway to turn the page or release early to return. A fast pull toward either end nudges the spring in that direction. The sheet settles at one end every time.
-- **Steadier finish.** The revealed sheet stays visible while the new editor takes over. Stray trackpad motion immediately after a manual turn no longer starts another one.
+- **Pin the measurement.** Drag a note’s top edge onto the desktop. Turn on click-through to work in the window underneath.
+- **Pull out the photo.** Paste an image, hover to preview it, and zoom with the wheel. Drag the image out of the preview. Just the image stays on screen.
+- **Set a reminder for 3 PM.** On the “Call the contractor” checklist line, type a space and `@`. Pick a time. Tick it off later and Trace records the date in the Logbook.
 
-### Also available from v0.42
+![The sample studio in Trace with a site checklist, facade sketch, key dimensions, reference photo and finish schedule](https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/studio.png)
 
-- **See the page underneath.** Scroll on a stack’s top bar to uncover the next or previous note as the top sheet lifts. A locked page shows only its lock cover.
-- **Smoother wheel turns.** The paper glides between wheel steps and responds to small scrolling movements. Reverse to pull the sheet back or pause to cancel. Choose wheel travel under **Settings → Floating notes → Stacked notes**.
-- **Clearer view.** The floating project button no longer displays a tooltip over the page.
+## A stack of notes in the space of one
 
-### Also available from v0.41
+Line up two floating notes by their top bars and release when **Release to stack** appears. In **v0.43**, drag a lower corner to peek underneath. Let go early to spring back, pull past halfway to turn, or flick to finish. Click the right corner for the next page and the left for the previous one.
 
-- **Move a whole list section.** Hover over a numbered or bulleted line and drag the grip on the left. Child items follow their parent. The blue line marks the destination. Numbering updates automatically, and Ctrl + Z undoes the move.
-- **Turn a page with the wheel.** Scroll on the top bar of a stack. The sheet follows your movement. Scroll back to reverse, or pause to cancel a partial turn. Use **Settings → Floating notes → Stacked notes** to adjust wheel travel or switch back to one step per page.
-- **Preview the motion.** Changing the page turn style previews it on your visible floating notes. Click **Replay** to see it again. Your stack order stays the same.
-- **Open Trace** from the stack count menu without separating your notes.
+Scroll on the top bar to turn pages with the wheel. Click the stack count and choose **Separate this note** to pull one sheet out.
 
-### Also available from v0.40
+**Need the whole screen?** Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> to hide or restore your floating notes. Choose how they reappear from the screen edge in **Settings → Floating notes**.
 
-- **Lists that renumber.** Type `1.` or `-` followed by Space, or select lines and choose numbering or bullets under **Aa**. Enter continues the list. Tab creates a child item and Shift + Tab brings it back. Press Enter on an empty item to leave the list.
-- **Paste paths as links.** Copy a file or folder path from Explorer and paste it into a note. Trace checks local and mapped drives. Available paths become inline links and missing or slow paths stay as text.
-- **Paper turns.** Choose Corner curl, Peel and settle, Fan out, Gentle tilt or No animation under **Settings → Floating notes → Page turn**. Scroll over a stack’s header in either direction.
-- **Screen handle.** Right-click to open Trace, show or hide floating notes, or jump to handle settings.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/motion.gif" width="760" alt="Three ways to bring floating notes back from the screen edge — Paste, Fan and Glide">
+</p>
 
-### Also available from v0.39
+## Capture first, organize later
 
-- **Background updates.** Trace checks at startup and every four hours. The top bar shows the available update and download progress. Click to update sooner or postpone for an hour from the notification.
-- **Automatic restart.** With automatic checks enabled, Trace downloads and verifies the package, waits for a minute of inactivity, then saves, checks a backup and restarts in the background. Turn off **Install automatically when idle** under **Settings → About → Update settings** to choose when to restart.
-- **One PIN for your notes.** Set up a PIN once. Hover over a card to lock it. After unlocking, the open padlock stays visible. Click it to lock again without entering your PIN. Existing PIN users confirm it once per PC to enable one-click locking.
-- **Shared libraries.** Update every PC to v0.39 or later before locking notes. Earlier builds can’t open the new locks. Existing locks and recovery keys continue to work. Unlocked notes remain readable on synced PCs until you lock them again.
+| When you need to… | Try this in Trace |
+| --- | --- |
+| Jot something down mid-call | Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> for a quick note. Select just the action lines to turn them into a checklist. |
+| Sketch a change | Open the pen tool to mark up an idea. Choose Graph paper in **Settings → Appearance** for a grid behind your notes. |
+| Find a reference without switching apps | Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> for Glance. Type a space and `&` in a note to attach a file or folder link to a line. |
+| Plan the next review | Group projects into Areas. Drag a note to Today, Anytime or Someday. Open a scheduled item in Calendar to jump back to its note. |
+| Turn a rough brief into a task list | Choose **Organize → GTD**. Start with offline rules or download an optional local AI model. Review the draft and check names, dates and dimensions before applying it. |
+| Get text out of a screenshot | Choose **OCR** to extract English text on your PC. Check the result before adding it to the note. |
 
-### Also available from v0.38
+## Try it with the sample studio
 
-- **A quieter desktop.** Switch to another window to hide file, folder and web links and the Logbook. Click the floating note to bring them back. Inline reminders and deadlines stay visible.
-- **Keep links in the main window.** Choose Settings → Floating notes → Always hide links in floating notes. The full editor still shows every link and completed task.
+1. Run [Windows Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe) or extract the [portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip) to a writable folder and run `TraceNotes.exe`. Both require Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
+2. Choose **Explore sample notes**. Find **Key dimensions** and **Site visit**. Drag the top edge of each card onto the desktop.
+3. Stack the two notes and try a corner turn. For more ideas, click the **lightbulb** to browse tips or save one as a note.
 
-### Also available from v0.37
+Prefer a clean slate? Choose **Start empty**. You can add the sample studio later in **Settings → Backup & sync → Sample notes**.
 
-- **Stack floating notes.** Line up their top bars and release when the stack hint appears. Scroll on the header to switch sheets. Click the stack icon to separate a note. Hold Alt while dragging to avoid stacking.
-- **Try four new paper styles.** Choose Curled page, Ruled pad, Graph paper or Dot grid in Settings → Appearance. Sketch pen, Pencil and Technical pen work offline.
-- **Discover unused tools.** Open the lightbulb, search the tips and save an example and its steps as a new note. Dismiss individual suggestions or turn them off in Appearance.
-- **Install downloaded updates.** After verification, About keeps Install now available. Trace rechecks saved downloads after restart. Retry verification reuses the saved ZIP when Windows temporarily blocks access.
+## Your notes and your PC
 
-If your previous build keeps returning to Download update, quit Trace from the tray and run the v0.43 Setup linked above once. Back up your notes first.
+**Local by default.** Windows protects the local library for your user profile. Diagnostics are off by default. You can use Trace without an AI model, a cloud account or a GitHub login.
 
-### Library and lock controls from v0.36
+**Keep shared files private.** Anyone with a synced folder or a portable `.trace` backup can read ordinary notes. Use **Locked Notes** for sensitive material and keep the recovery key separately. Unlocking a note also unlocks it on synced PCs.
 
-- **Open existing library** on the welcome screen or in **Settings → Backup & sync**. Select the synced **Trace Library** folder on your second PC. Wait for OneDrive to finish syncing first.
-- **Merge libraries** syncs both ways and keeps conflicting edits separately. **Replace this PC’s library** starts with the shared notes alone. Trace verifies a local backup of your previous notes under **Backups → Library changes** before switching. Keep this backup private.
-- **Lock a note in place** with the padlock on its card or in the editor. Its title, text, tasks and pictures are hidden. Find it on the board or in **Locked**. Enter the PIN to open it and lock it again when done. Unlocking syncs across PCs. On a new PC, protected notes may require the recovery key.
+<details>
+<summary><strong>Use the same library on a second PC</strong></summary>
 
-### Upgrading your library
+Back up both libraries first. In **Settings → Backup & sync**, choose a private OneDrive or Google Drive folder. After the cloud client finishes syncing, choose **Open existing library** on the second PC and select the synced Trace Library folder.
 
-**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.43 before editing again. When upgrading from v0.34 or earlier, the first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
+- **Merge libraries** keeps both collections and preserves conflicting edits separately.
+- **Replace this PC’s library** starts with the shared collection. Trace verifies a local recovery backup first.
 
-- Notes, images, thumbnails, settings and previous note revisions use automatic Windows profile encryption. There is no new password, account or key to enter.
-- Use Backup & sync to move data between PCs. Copying the local Library directory alone does not transfer Windows protection.
-- **Anyone with your synced folder or a portable .trace backup can open ordinary notes.** Transfer files carry their own decoding information. They provide no access control against someone with the files. Keep folders private and use Locked Notes for sensitive material. Existing lock credentials are unchanged.
-- Existing exports, older cloud versions and files linked outside Trace can remain readable. Earlier backup formats are still supported for import.
+Click **Check now** on both PCs and compare library revisions. Trace reports local folder checks. Check your cloud client for upload progress. File and folder links point to the original PC. They do not copy those files.
 
-### Updates in v0.34
+</details>
 
-- **Download progress** shows the percentage, downloaded and total size, remaining data, recent speed and estimated time. You can cancel before installation.
-- **Install now** appears after package verification. Trace saves open notes and checks a local recovery backup before closing. If saving or backup verification fails, the app stays open.
-- **Automatic restart** opens the new version. If startup fails, the updater attempts to restore the previous app files.
+<details>
+<summary><strong>Update an existing installation or restore a backup</strong></summary>
 
-These controls apply to updates started from v0.34 onward. Earlier builds use their existing installer. Find the new recovery files in the **Backups → Updates** folder under the local Trace data folder. Open **Settings → Backup & sync → Restore** to review one. The backups contain ordinary notes and images, so keep them private. Locked notes retain their encryption.
+Open **Settings → About → Check for updates**. Enable **Include beta releases** for v0.43. With automatic updates enabled, Trace checks at startup and every four hours. Before an idle restart it verifies the download, saves open notes and checks a recovery backup. Turn off **Install automatically when idle** to restart on your own schedule.
 
-### OneDrive and reminders in v0.33
+Before a manual upgrade, save a separate `.trace` backup, let sync finish, and choose **Quit Trace** from the system tray. Update every connected PC before editing again. When upgrading from v0.34 or earlier, keep your older backup. The converted library cannot be opened in those versions.
 
-- Press Enter before a reminder or link to keep it on the original line. Drag the grip to move it deliberately.
-- In **Settings → Reminders**, set different times for Today, Tomorrow and This Evening. Existing reminders keep their times.
-- In **Settings → Backup & sync**, choose the same private OneDrive folder on both PCs. Trace keeps an offline copy and exchanges saved notes and original images. After OneDrive finishes, select **Check now** on both PCs and compare their library revisions. The indicator reports local folder checks. OneDrive reports cloud transfer status.
+If an older version keeps asking you to download again, quit it from the tray and run [Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe) once. To recover a library, open **Settings → Backup & sync → Restore** and review the backup before restoring.
 
-Back up both libraries before connecting. Anyone with folder access can read ordinary notes. If two offline edits conflict, Trace keeps both versions for review.
+</details>
 
-## Portable setup
+<details>
+<summary><strong>Choose a download and verify the file</strong></summary>
 
-1. Download the **Trace-Windows-x64** ZIP. The GitHub-generated source archives contain only release information.
-2. Extract the ZIP to a writable folder. Open **TraceNotes.exe**. Windows x64 and the Microsoft Edge WebView2 Runtime are required.
-3. Open an existing synced library, start empty or explore the sample studio. Open the included Quick Start guide for shortcuts, privacy details and backup instructions.
+Setup adds Trace to the Start menu. The portable ZIP includes the offline **Quick Start** guide, examples and third-party notices. Both use your Windows profile for the local library. Use **Backup & sync** when moving notes to a new PC.
 
-If you already use Trace, back up the library, quit the old version from its tray icon and launch the new version. Existing notes and model downloads stay in the same Windows profile.
+From your download folder, run the command for your file in PowerShell. Compare the result with the corresponding SHA-256 link above.
 
-## Updates inside Trace
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Setup-0.43-x64-unsigned.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Windows-x64-0.43.zip
+```
 
-From v0.32 onward, open **Settings → About → Check for updates**. No GitHub account, token or separate client is required.
+This repository distributes Windows builds and the signed update list. The application source is private. GitHub’s automatically generated source archives contain release information only.
 
-- **Beta** includes early releases. Switch off **Include beta releases** to follow Stable.
-- Automatic checks and optional background downloads are under **Update settings**.
-- Trace verifies the signed release list, package digest and executable version. Turn off automatic installation for manual restarts.
+</details>
 
-## Distribution
+---
 
-This repository hosts Windows releases and the signed update list. The application source is private. The Windows executable is currently unsigned. Use the accompanying SHA-256 files to check manually downloaded packages. The ZIP includes license texts and third-party acknowledgements.
+**Built by [aLazyComputer](https://github.com/alazycomputer)** &nbsp; · &nbsp; [Report a bug or suggest a feature](https://github.com/alazycomputer/Trace-Releases/issues/new) &nbsp; · &nbsp; [Browse releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-Maintained by [aLazyComputer](https://github.com/alazycomputer).
+Please leave private notes, client details and recovery keys out of public issues.
