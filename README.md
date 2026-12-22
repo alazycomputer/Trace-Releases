@@ -2,20 +2,27 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.39/Trace-Setup-0.39-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.39/Trace-Setup-0.39-x64-unsigned.exe.sha256)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.40/Trace-Setup-0.40-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.40/Trace-Setup-0.40-x64-unsigned.exe.sha256)
 
 > **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
 Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.39/Trace-Windows-x64-0.39.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.39) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.40/Trace-Windows-x64-0.40.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.40) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-### New in v0.39
+### New in v0.40
+
+- **Lists that renumber.** Type `1.` or `-` followed by Space, or select lines and choose numbering or bullets under **Aa**. Enter continues the list. Tab creates a child item and Shift + Tab brings it back. Press Enter on an empty item to leave the list.
+- **Paste paths as links.** Copy a file or folder path from Explorer and paste it into a note. Trace checks local and mapped drives. Available paths become inline links and missing or slow paths stay as text.
+- **Paper turns.** Choose Corner curl, Peel and settle, Fan out, Gentle tilt or No animation under **Settings → Floating notes → Page turn**. Scroll over a stack’s header in either direction.
+- **Screen handle.** Right-click to open Trace, show or hide floating notes, or jump to handle settings.
+
+### Also available from v0.39
 
 - **Background updates.** Trace checks at startup and every four hours. The top bar shows the available update and download progress. Click to update sooner or postpone for an hour from the notification.
 - **Automatic restart.** With automatic checks enabled, Trace downloads and verifies the package, waits for a minute of inactivity, then saves, checks a backup and restarts in the background. Turn off **Install automatically when idle** under **Settings → About → Update settings** to choose when to restart.
 - **One PIN for your notes.** Set up a PIN once. Hover over a card to lock it. After unlocking, the open padlock stays visible. Click it to lock again without entering your PIN. Existing PIN users confirm it once per PC to enable one-click locking.
-- **Shared libraries.** Update every PC to v0.39 before locking notes. Earlier builds can’t open the new locks. Existing locks and recovery keys continue to work. Unlocked notes remain readable on synced PCs until you lock them again.
+- **Shared libraries.** Update every PC to v0.39 or later before locking notes. Earlier builds can’t open the new locks. Existing locks and recovery keys continue to work. Unlocked notes remain readable on synced PCs until you lock them again.
 
 ### Also available from v0.38
 
@@ -29,7 +36,7 @@ Quit Trace from the system tray before running Setup. Choose the optional deskto
 - **Discover unused tools.** Open the lightbulb, search the tips and save an example and its steps as a new note. Dismiss individual suggestions or turn them off in Appearance.
 - **Install downloaded updates.** After verification, About keeps Install now available. Trace rechecks saved downloads after restart. Retry verification reuses the saved ZIP when Windows temporarily blocks access.
 
-If your previous build keeps returning to Download update, quit Trace from the tray and run the v0.39 Setup linked above once. Back up your notes first.
+If your previous build keeps returning to Download update, quit Trace from the tray and run the v0.40 Setup linked above once. Back up your notes first.
 
 ### Library and lock controls from v0.36
 
@@ -39,7 +46,7 @@ If your previous build keeps returning to Download update, quit Trace from the t
 
 ### Upgrading your library
 
-**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.39 before editing again. When upgrading from v0.34 or earlier, the first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
+**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.40 before editing again. When upgrading from v0.34 or earlier, the first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
 
 - Notes, images, thumbnails, settings and previous note revisions use automatic Windows profile encryption. There is no new password, account or key to enter.
 - Use Backup & sync to move data between PCs. Copying the local Library directory alone does not transfer Windows protection.
