@@ -2,17 +2,21 @@
 
 Keep notes, checklists, sketches and reference images beside your work.
 
-**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Setup-0.35-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Setup-0.35-x64-unsigned.exe.sha256)
+**[Download Windows Setup · x64 · Unsigned beta](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35.1/Trace-Setup-0.35.1-x64-unsigned.exe)** · [Installer SHA-256](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35.1/Trace-Setup-0.35.1-x64-unsigned.exe.sha256)
 
 > **Unsigned beta** — Windows may show “Unknown publisher” or a SmartScreen warning. This installer has no Windows publisher signature. The signed in-app update list only verifies update downloads.
 
 Quit Trace from the system tray before running Setup. Choose the optional desktop shortcut or open Trace from the Start menu.
 
-[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35/Trace-Windows-x64-0.35.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.35) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
+[Portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.35.1/Trace-Windows-x64-0.35.1.zip) · [Release notes and checksums](https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.35.1) · [All releases](https://github.com/alazycomputer/Trace-Releases/releases)
 
-### New in v0.35
+### New in v0.35.1
 
-**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.35 before editing again. The first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
+This release includes the automatic encryption introduced in v0.35 and fixes a startup stall when upgrading an existing library. You can skip v0.35 and go directly from v0.34 to this build. Trace checks encrypted copies in a separate folder before switching over. Shared-folder conversion waits for the board to open.
+
+If v0.35 cannot open, restart Windows to close any stalled processes, then install v0.35.1 over the existing installation. Keep your data folder and backups. Use the new Setup directly if the in-app updater cannot open.
+
+**Before upgrading**, save a separate .trace backup, let all PCs finish syncing and quit older versions. Update every connected PC to v0.35.1 before editing again. The first launch converts the library and recognized sync files automatically. Earlier versions cannot read the new files. Keep your older backup private if you need to revert.
 
 - Notes, images, thumbnails, settings and previous note revisions use automatic Windows profile encryption. There is no new password, account or key to enter.
 - Use Backup & sync to move data between PCs. Copying the local Library directory alone does not transfer Windows protection.
