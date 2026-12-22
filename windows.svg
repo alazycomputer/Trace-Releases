@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="48" viewBox="0 0 252 48" role="img" aria-label="Download for Windows">
+<title>Download for Windows</title>
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#2175ef"/><stop offset="1" stop-color="#1253d0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="251" height="47" rx="10" fill="url(#a)" stroke="#3c81f7"/>
+<path fill="#fff" d="M20 15h8v8h-8zM30 15h8v8h-8zM20 25h8v8h-8zM30 25h8v8h-8z"/>
+<text x="51" y="29.5" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="bold">Download for Windows</text>
+</svg>
