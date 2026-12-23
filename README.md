@@ -22,6 +22,8 @@
 
 Already using Trace? Open **Settings → About → Check for updates**. You can update without a GitHub account.
 
+**Portable update verification failed?** If Trace is deep inside nested folders, Windows may fail to read its version during an update. Back up your notes and quit Trace from the tray. Extract the latest ZIP into a short, writable folder or use Setup. Leave your notes and sync folder in place.
+
 ## From site to studio
 
 You’re checking a door detail. The height is in yesterday’s notes, the finish is in a photo, and the contractor needs an answer by three. **Trace keeps all three beside the drawing.**
