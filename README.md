@@ -1,22 +1,24 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/banner.png" width="100%" alt="Trace for Windows. Keep the details in sight. Float notes, sketches and checklists over the apps you work in.">
+  <img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/gh-pages/banner.png" width="100%" alt="Trace for Windows. Keep the details in sight. Float notes, sketches and checklists over the apps you work in.">
 </p>
 
 <p align="center">
-  <strong>Windows&nbsp;x64 &nbsp;·&nbsp; v0.43&nbsp;beta &nbsp;·&nbsp; Works&nbsp;offline &nbsp;·&nbsp; No&nbsp;account&nbsp;required</strong>
+  <strong>Windows&nbsp;x64 &nbsp;·&nbsp; v1.0&nbsp;stable &nbsp;·&nbsp; Works&nbsp;offline &nbsp;·&nbsp; No&nbsp;account&nbsp;required</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/windows.svg" height="48" alt="Download for Windows, x64 unsigned beta installer"></a>
+  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Setup-1.0-x64-unsigned.exe"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/windows.svg" height="48" alt="Download for Windows, x64 unsigned installer"></a>
   &nbsp;
-  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/portable.svg" height="48" alt="Download the portable ZIP"></a>
+  <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Windows-x64-1.0.zip"><img src="https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/portable.svg" height="48" alt="Download the portable ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v0.43">Release&nbsp;notes</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe.sha256">Installer&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip.sha256">ZIP&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases">All&nbsp;versions</a>
+  <a href="https://alazycomputer.github.io/Trace-Releases/">Website</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0">Release&nbsp;notes</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Setup-1.0-x64-unsigned.exe.sha256">Installer&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Windows-x64-1.0.zip.sha256">ZIP&nbsp;SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/alazycomputer/Trace-Releases/releases">All&nbsp;versions</a>
 </p>
 
-> **Unsigned beta** — The Windows app and installer are unsigned. Windows may show “Unknown publisher” or a SmartScreen warning. Trace verifies a signed list for in-app updates.
+> **Unsigned installer** — The Windows app and installer are unsigned. Windows may show “Unknown publisher” or a SmartScreen warning. Trace verifies a signed list for in-app updates.
+
+**New in 1.0** · Trace loads fewer windows at startup and releases idle previews. Click or drag either bottom corner to turn a stacked note. Only the chosen paper style adds a visible fold.
 
 ## From site to studio
 
@@ -26,11 +28,11 @@ You’re checking a door detail. The height is in yesterday’s notes, the finis
 - **Pull out the photo.** Paste an image, hover to preview it, and zoom with the wheel. Drag the image out of the preview. Just the image stays on screen.
 - **Set a reminder for 3 PM.** On the “Call the contractor” checklist line, type a space and `@`. Pick a time. Tick it off later and Trace records the date in the Logbook.
 
-![The sample studio in Trace with a site checklist, facade sketch, key dimensions, reference photo and finish schedule](https://raw.githubusercontent.com/alazycomputer/Trace-Releases/5d9b0efcfdaa01f7118c9c123e23521c88c0ba0d/studio.png)
+![The sample studio in Trace with a site checklist, facade sketch, key dimensions, reference photo and finish schedule](https://raw.githubusercontent.com/alazycomputer/Trace-Releases/gh-pages/studio.png)
 
 ## A stack of notes in the space of one
 
-Line up two floating notes by their top bars and release when **Release to stack** appears. In **v0.43**, drag a lower corner to peek underneath. Let go early to spring back, pull past halfway to turn, or flick to finish. Click the right corner for the next page and the left for the previous one.
+Line up two floating notes by their top bars and release when **Release to stack** appears. In **v1.0**, drag a lower corner to peek underneath. Let go early to spring back, pull past halfway to turn, or flick to finish. Click the right corner for the next page and the left for the previous one.
 
 Scroll on the top bar to turn pages with the wheel. Click the stack count and choose **Separate this note** to pull one sheet out.
 
@@ -53,7 +55,7 @@ Scroll on the top bar to turn pages with the wheel. Click the stack count and ch
 
 ## Try it with the sample studio
 
-1. Run [Windows Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe) or extract the [portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Windows-x64-0.43.zip) to a writable folder and run `TraceNotes.exe`. Both require Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
+1. Run [Windows Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Setup-1.0-x64-unsigned.exe) or extract the [portable ZIP](https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Windows-x64-1.0.zip) to a writable folder and run `TraceNotes.exe`. Both require Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
 2. Choose **Explore sample notes**. Find **Key dimensions** and **Site visit**. Drag the top edge of each card onto the desktop.
 3. Stack the two notes and try a corner turn. For more ideas, click the **lightbulb** to browse tips or save one as a note.
 
@@ -80,11 +82,11 @@ Click **Check now** on both PCs and compare library revisions. Trace reports loc
 <details>
 <summary><strong>Update an existing installation or restore a backup</strong></summary>
 
-Open **Settings → About → Check for updates**. Enable **Include beta releases** for v0.43. With automatic updates enabled, Trace checks at startup and every four hours. Before an idle restart it verifies the download, saves open notes and checks a recovery backup. Turn off **Install automatically when idle** to restart on your own schedule.
+Open **Settings → About → Check for updates**. Both update channels offer v1.0. New installations follow stable releases by default. With automatic updates enabled, Trace checks at startup and every four hours. Before an idle restart it verifies the download, saves open notes and checks a recovery backup. Turn off **Install automatically when idle** to restart on your own schedule.
 
 Before a manual upgrade, save a separate `.trace` backup, let sync finish, and choose **Quit Trace** from the system tray. Update every connected PC before editing again. When upgrading from v0.34 or earlier, keep your older backup. The converted library cannot be opened in those versions.
 
-If an older version keeps asking you to download again, quit it from the tray and run [Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v0.43/Trace-Setup-0.43-x64-unsigned.exe) once. To recover a library, open **Settings → Backup & sync → Restore** and review the backup before restoring.
+If an older version keeps asking you to download again, quit it from the tray and run [Setup](https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Setup-1.0-x64-unsigned.exe) once. To recover a library, open **Settings → Backup & sync → Restore** and review the backup before restoring.
 
 </details>
 
@@ -96,8 +98,8 @@ Setup adds Trace to the Start menu. The portable ZIP includes the offline **Quic
 From your download folder, run the command for your file in PowerShell. Compare the result with the corresponding SHA-256 link above.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Setup-0.43-x64-unsigned.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Windows-x64-0.43.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Setup-1.0-x64-unsigned.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Trace-Windows-x64-1.0.zip
 ```
 
 This repository distributes Windows builds and the signed update list. The application source is private. GitHub’s automatically generated source archives contain release information only.
