@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace for Windows — Sticky notes for design work</title>
+<meta name="description" content="Keep sketches, measurements and checklists above your work. A Windows notebook with floating paper stacks, reminders and optional on-device AI.">
+<meta name="theme-color" content="#f4f8ff">
+<meta property="og:title" content="Trace for Windows · Keep the details in sight">
+<meta property="og:description" content="Float a sketch, pin dimensions and turn field notes into a checklist. Works offline.">
+<meta property="og:image" content="https://alazycomputer.github.io/Trace-Releases/studio.png">
+<link rel="canonical" href="https://alazycomputer.github.io/Trace-Releases/">
+<link rel="icon" href="trace.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="hand.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="win" viewBox="0 0 22 22"><path fill="currentColor" stroke="none" d="M1 1h9v9H1zM12 1h9v9h-9zM1 12h9v9H1zM12 12h9v9h-9z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M15 4l5 5M3 21l6-1L21 8a2 2 0 0 0 0-3l-2-2a2 2 0 0 0-3 0L4 15zM4 15l5 5"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M1 12Q12-5 23 12Q12 29 1 12Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+</defs></svg>
+<header class="limit">
+<a class="brand" href="./"><img src="trace.svg" alt="" width="36" height="36">Trace</a>
+<nav aria-label="Main"><a href="#tour">Features</a><a href="#faq">FAQ</a><a href="https://github.com/alazycomputer/Trace-Releases/releases">Releases ↗</a></nav>
+<a class="navbutton" href="#download"><svg><use href="#down"/></svg>Download</a>
+</header>
+<main>
+<section class="hero">
+<div class="limit intro">
+<div class="copy">
+<a class="edition" href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0"><i></i> Trace 1.0 for Windows <span>→</span></a>
+<h1>Keep the details<br><em>in sight.<svg viewBox="0 0 272 22" aria-hidden="true"><path d="M4 18Q100 -2 269 7Q180 4 126 15"/></svg></em></h1>
+<p class="lede">Pin a sketch above your drawing, keep dimensions close and turn your site notes into a checklist. All on your Windows desktop.</p>
+<div class="actions" id="download">
+<a class="primary" href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Setup-1.0-x64-unsigned.exe"><svg><use href="#win"/></svg>Download for Windows</a>
+<a class="zip" href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0/Trace-Windows-x64-1.0.zip"><svg><use href="#down"/></svg>Portable ZIP</a>
+</div>
+<div class="fine">Windows x64 &nbsp;·&nbsp; No account required &nbsp;·&nbsp; <a href="#signing">Unsigned installer</a></div>
+</div>
+<div class="desk" aria-label="Interactive example of floating notes">
+<div class="drawing paper"><img src="facade.png" alt="Pencil perspective of a courtyard house"><span>01 &nbsp; / &nbsp; Courtyard House</span><span>Facade study</span></div>
+<div class="measure paper"><strong>Key dimensions</strong><dl><dt>Clear ceiling</dt><dd>2,850 mm</dd><dt>Sill height</dt><dd>750 mm</dd><dt>Door height</dt><dd>2,400 mm</dd></dl></div>
+<fieldset class="note paper">
+<legend>Site visit checklist demo</legend>
+<div class="notehead"><svg><use href="#stack"/></svg> Courtyard House <span id="count" aria-live="polite">1 / 3</span></div>
+<strong>Site visit</strong>
+<label><input type="checkbox" checked><span>Verify door height</span></label>
+<label><input type="checkbox"><span>Mark power points</span></label>
+<label><input type="checkbox"><span>Photograph west wall</span></label>
+</fieldset>
+<div class="hint">Try the checklist<svg viewBox="0 0 64 36"><path d="M3 31Q46 38 55 4M42 12 56 3l4 16"/></svg></div>
+</div>
+</div>
+</section>
+<section class="keys limit" aria-label="Default keyboard shortcuts">
+<div><svg><use href="#pen"/></svg><span>Quick note</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>N</kbd></div>
+<div><svg><use href="#eye"/></svg><span>Glance</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></div>
+<div><svg><use href="#stack"/></svg><span>Show or hide notes</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>F</kbd></div>
+</section>
+<section id="tour" class="limit">
+<div class="features"><small>Inside Trace</small>
+<h2>From site to studio.</h2>
+<details open name="demo">
+<summary>Capture the whole brief</summary><p>Keep text, sketches, photos and file links in one note. Turn just the action lines into a checklist. Type <kbd>@</kbd> on a line to schedule it.</p>
+</details>
+<details name="demo"><summary>Make room for your work</summary><p>Call up floating notes from the screen edge. Stack them by lining up their top bars. Drag a bottom corner to turn a page or switch on click-through to draw underneath.</p></details>
+<details name="demo"><summary>Organize on your PC</summary><p>Use offline rules or download an optional local AI model. Review a suggested task list, check the measurements and save a copy when you want to keep both drafts.</p></details>
+</div>
+<div class="gallery"><a href="studio.png"><img src="studio.png" alt="Sample project board with sketches, tasks, finishes and dimensions" loading="lazy"></a>
+<video controls playsinline muted loop preload="none" poster="studio.png" aria-label="Desktop animation preview with Paste, Fan and Glide" hidden src="motion.mp4"></video>
+<a href="organize.png" hidden><img src="organize.png" alt="Reviewing a suggested list of tasks before applying changes" loading="lazy"></a>
+</div>
+</section>
+<section class="faq" id="faq"><div class="limit faqgrid">
+<div><small>Getting started</small><h2>Good to know.</h2></div>
+<div>
+<details><summary>Which download should I choose?</summary><p>Choose Setup for a Start menu shortcut. For the portable version, extract the ZIP to a writable folder and open <b>TraceNotes.exe</b>. Both use your Windows profile for notes and require Windows x64 with <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/">WebView2</a>. Choose <b>Explore sample notes</b> for a guided first project.</p></details>
+<details id="signing"><summary>Why does Windows say “Unknown publisher”?</summary><p>The Windows app and installer are unsigned. Windows may show a SmartScreen warning. Check the source and compare your file’s SHA-256 with the <a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0">published checksums</a> before running it. The signed update list verifies in-app downloads separately.</p></details>
+<details><summary>Can I work offline?</summary><p>Yes. Notes, sketches, reminders and built-in organizing rules work locally. Keep Trace running in the tray for reminders. Updates, link previews, model downloads and cloud sync can use the internet. Diagnostics are off by default.</p></details>
+<details><summary>Can I use a second PC?</summary><p>Back up both libraries. Choose a private synced folder in <b>Settings → Backup &amp; sync</b>. Once OneDrive or Google Drive has synced it, choose <b>Open existing library</b> on the second PC. Anyone with the synced folder or a portable backup can read ordinary notes. Lock sensitive notes and keep your recovery key separately.</p></details>
+<details><summary>How do I update from the beta?</summary><p>Back up your notes, then open <b>Settings → About → Check for updates</b>. Both channels receive 1.0. For a manual upgrade, quit Trace from the system tray first. Keep all synced PCs on the same version.</p></details>
+</div>
+</div></section>
+</main>
+<footer class="limit"><a class="brand" href="./"><img src="trace.svg" width="27" height="27" alt="">Trace</a>
+<span>By <a href="https://github.com/alazycomputer">aLazyComputer</a></span>
+<a href="https://github.com/alazycomputer/Trace-Releases">GitHub ↗</a><a href="https://github.com/alazycomputer/Trace-Releases/issues">Feedback ↗</a><a href="hand-license.txt">Font license</a></footer>
+<script src="site.js"></script>
+</body></html>
