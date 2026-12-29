@@ -18,7 +18,7 @@
 
 > **Unsigned installer** — The Windows app and installer are unsigned. Windows may show “Unknown publisher” or a SmartScreen warning. Trace verifies a signed list for in-app updates.
 
-**New in 1.0.8** · Drag a link between words or next to another link. Type 3. and a space to resume a list. Type 3450 - 2850 = to calculate. Shift-click notes and choose Merge to make a combined copy. [See the controls](https://alazycomputer.github.io/Trace-Releases/#v1.0.8)
+**New in 1.0.8** · Drag a link between words or next to another link. Type 3. and a space to resume a list. Type 3450 - 2850 = to calculate. Shift-click notes and choose Merge to make a combined copy. [Try the four features](https://alazycomputer.github.io/Trace-Releases/#latest)
 
 **Moving between PCs?** Update both. For an older locked note, enter the PIN and choose **Recovery key** on your original PC. Keep the recovery key private. After OneDrive finishes syncing the Locks folder, use the same PIN on the other PC. Use a private folder because someone with a copy can try PINs offline. Dictionary words sync even when you choose **Custom** settings on one PC.
 
