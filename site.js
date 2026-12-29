@@ -175,3 +175,28 @@ panels.forEach((panel, index) => {
  }
  filter();byHash();window.addEventListener('hashchange',byHash);
 })();
+
+// A self-contained example. The figures stay in the browser.
+(()=>{
+ const buttons=[...document.querySelectorAll('.tryChoices button')];
+ const previews=document.querySelector('.tryView').children;
+ buttons.forEach(button=>button.onclick=()=>{
+   buttons.forEach((b,i)=>{
+     const chosen=b===button;
+     b.setAttribute('aria-pressed',String(chosen));
+     document.getElementById(b.getAttribute('aria-controls')).hidden=!chosen;
+     previews[i].hidden=!chosen;
+   });
+ });
+ const inputs=[...document.querySelectorAll('.trySum input')];
+ for(const input of inputs)input.oninput=()=>{
+   const [a,b]=inputs.map(i=>i.valueAsNumber);
+   document.querySelector('.trySum output').value=inputs.every(i=>i.validity.valid&&i.value!=='')?String(Math.round((a-b)*100)/100):'—';
+ };
+ let step=0;
+ document.getElementById('tryNumber').onclick=e=>{
+   step=(step+1)%3;
+   document.getElementById('nextNumber').textContent=['│','3.  Sections│','3.  Sections\n4.  │'][step];
+   e.currentTarget.textContent=['Type 3. and Space →','Press Enter →','Replay ↻'][step];
+ };
+})();

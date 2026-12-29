@@ -7,11 +7,11 @@
 <meta name="description" content="Keep sketches, measurements and checklists above your work. A Windows notebook with floating paper stacks, reminders and optional on-device AI.">
 <meta name="theme-color" content="#f4f8ff">
 <meta property="og:title" content="Trace for Windows · Keep the details in sight">
-<meta property="og:description" content="Float a sketch, pin dimensions and turn field notes into a checklist. Works offline.">
+<meta property="og:description" content="Calculate in a note, place links beside your text and merge site notes into one brief. Works offline.">
 <meta property="og:image" content="https://alazycomputer.github.io/Trace-Releases/studio.png">
 <link rel="canonical" href="https://alazycomputer.github.io/Trace-Releases/">
 <link rel="icon" href="trace.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=108-tour">
 <link rel="preload" href="hand.ttf" as="font" type="font/ttf" crossorigin>
 </head>
 <body>
@@ -24,16 +24,16 @@
 </defs></svg>
 <header class="limit">
 <a class="brand" href="./"><img src="trace.svg" alt="" width="36" height="36">Trace</a>
-<nav aria-label="Main"><a href="#tour">Features</a><a href="#history">Updates</a><a href="#desk">Try it</a><a href="#faq">FAQ</a><a href="https://github.com/alazycomputer/Trace-Releases/releases">Releases ↗</a></nav>
+<nav aria-label="Main"><a href="#latest">Features</a><a href="#history">Updates</a><a href="#desk">Try it</a><a href="#faq">FAQ</a><a href="https://github.com/alazycomputer/Trace-Releases/releases">Releases ↗</a></nav>
 <a class="navbutton" href="#download"><svg><use href="#down"/></svg>Download</a>
 </header>
 <main>
 <section class="hero">
 <div class="limit intro">
 <div class="copy">
-<a class="edition" href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.8"><i></i> Trace 1.0.8 for Windows <span>→</span></a>
+<a class="edition" href="#latest"><i></i> New in Trace 1.0.8 <span>→</span></a>
 <h1>Keep the details<br><em>in sight.<svg viewBox="0 0 272 22" aria-hidden="true"><path d="M4 18Q100 -2 269 7Q180 4 126 15"/></svg></em></h1>
-<p class="lede">Pin a sketch above your drawing, keep dimensions close and turn your site notes into a checklist. All on your Windows desktop.</p>
+<p class="lede">Float a sketch above your drawing, calculate dimensions in place and combine site notes into a single brief. Works offline on Windows.</p>
 <div class="actions" id="download">
 <a class="primary" href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0.8/Trace-Setup-1.0.8-x64-unsigned.exe"><svg><use href="#win"/></svg>Download for Windows</a>
 <a class="zip" href="https://github.com/alazycomputer/Trace-Releases/releases/download/v1.0.8/Trace-Windows-x64-1.0.8.zip"><svg><use href="#down"/></svg>Portable ZIP</a>
@@ -60,11 +60,55 @@
 <div><svg><use href="#eye"/></svg><span>Glance</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></div>
 <div><svg><use href="#stack"/></svg><span>Show or hide notes</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>F</kbd></div>
 </section>
+<section id="latest" class="limit" aria-labelledby="latestTitle">
+ <div class="newHeading"><div><small>New in Trace 1.0.8</small>
+ <h2 id="latestTitle">From measurements to meeting notes.</h2></div>
+ <a href="#v1.0.8">Release notes →</a></div>
+ <div class="tryRow">
+ <div class="tryCopy">
+ <div class="tryChoices" role="group" aria-label="Explore the latest features">
+ <button aria-pressed="true" aria-controls="tryCalc">Calculate</button>
+ <button aria-pressed="false" aria-controls="tryLinks">Links</button>
+ <button aria-pressed="false" aria-controls="tryList">Lists</button>
+ <button aria-pressed="false" aria-controls="tryMerge">Merge</button>
+ </div>
+ <div id="tryCalc">
+ <h3>Check the ceiling drop.</h3>
+ <p>Type a calculation on a line in Trace and press <kbd>=</kbd>. Trace adds the result on the same line. You can type the units right after it.</p>
+ <div class="trySum">
+ <b>Floor to floor − clear ceiling (mm)</b>
+ <div><input aria-label="Floor to floor in millimetres" type="number" min="0" max="999999" step="0.01" value="3450"> − <input aria-label="Clear ceiling in millimetres" type="number" min="0" max="999999" step="0.01" value="2850"> = <output aria-live="polite">600</output></div>
+ </div>
+ </div>
+ <div id="tryLinks" hidden>
+ <h3>Keep references beside the brief.</h3>
+ <p>Paste a URL or a valid file path at the cursor. Type a label immediately before the link.</p>
+ <p>Drag the dotted handle to move a link between words, after another link or onto a blank line. The blue caret shows where it will land.</p>
+ </div>
+ <div id="tryList" hidden>
+ <h3>Pick up where you left off.</h3>
+ <p>Removed a list number with Backspace? Type the next number, a period and a space. Trace restores the list and continues numbering when you press Enter.</p>
+ <button type="button" id="tryNumber">Type 3. and Space →</button>
+ </div>
+ <div id="tryMerge" hidden>
+ <h3>Bring a site review together.</h3>
+ <p>Hold <kbd>Shift</kbd> and click notes in the order you want them. Choose <b>Merge</b>, name the copy and select <b>Create copy</b>.</p>
+ <p>The originals keep their reminders. Dates in the copy are text, so you won’t get two alerts. PIN-protected notes stay separate.</p>
+ </div>
+ </div>
+ <div class="tryView">
+ <button class="snap" type="button"><img src="math.png" width="1220" height="820" alt="A ceiling height calculation in a Trace note" loading="lazy"><span>Enlarge calculation</span></button>
+ <button class="snap" type="button" hidden><img src="move.png" width="1220" height="820" alt="Plans and Inspiration links together on the Office interiors line" loading="lazy"><span>Enlarge inline links</span></button>
+ <div class="tryPaper" hidden><div><strong>Drawing issue</strong><ol><li>Floor plan</li><li>Lighting layout</li></ol><div id="nextNumber" aria-live="polite">│</div></div></div>
+ <button class="snap" type="button" hidden><img src="merge.png" width="1220" height="820" alt="Office and Site notes merged with a checklist and facade sketch" loading="lazy"><span>Enlarge merged note</span></button>
+ </div></div>
+</section>
+
 <section id="tour" class="limit">
 <div class="features"><small>Inside Trace</small>
 <h2>From site to studio.</h2>
 <details open name="demo">
-<summary>Capture the whole brief</summary><p>Keep text, sketches, photos and file links in one note. Turn just the action lines into a checklist. Type <kbd>@@</kbd> on a line to schedule it.</p>
+<summary>Capture the whole brief</summary><p>Keep text, sketches, photos and file links in one note. Turn just the action lines into a checklist. Type <kbd>@@</kbd> on a line to set a reminder ahead of its deadline.</p>
 </details>
 <details name="demo"><summary>Make room for your work</summary><p>Call up floating notes from the screen edge. Stack them by lining up their top bars. Drag a bottom corner to turn a page or switch on click-through to draw underneath.</p></details>
 <details name="demo"><summary>Organize on your PC</summary><p>Use offline rules or download an optional local AI model. Review a suggested task list, check the measurements and save a copy when you want to keep both drafts.</p></details>
@@ -83,7 +127,7 @@
   <div class="deskChoices" role="group" aria-label="Demo appearance">
    <button data-tone="day" aria-pressed="true">Light</button><button data-tone="night" aria-pressed="false">Dark</button><button data-tone="black" aria-pressed="false">OLED</button>
   </div>
-  <p class="howto"><b>In Trace</b> Hold <kbd>Shift</kbd> and click several notes. Drag the group off the board to make a stack.</p>
+  <p class="howto"><b>In Trace</b> Hold <kbd>Shift</kbd> and click several notes. Drag the group off the board to make a stack. On the desktop, Shift-drag a header to move snapped notes together. Double-click its blank area to roll up a note.</p>
  </div>
  <div class="mockDesk" data-mode="day">
   <div class="dwgBar"><span>Courtyard House</span><span>A–04 &nbsp; / &nbsp; Ground floor</span></div>
@@ -111,8 +155,8 @@
  <div class="archiveIntro"><small>Release history</small><h2 id="history-title">Every change, <br>from the first note.</h2>
  <p>Explore 55 milestones. Open a version for the details or search for a feature.</p>
  <input id="findRelease" type="search" placeholder="Search versions or features" aria-label="Search update history"><p class="buildCount" aria-live="polite"></p>
- <p class="fineprint">Dates follow the in-app roadmap. Versions 0 through 0.3 were reconstructed from early development records. Screenshots show these features in the current build.</p></div>
- <div><div id="changes"><details id="v1.0.8"><summary><b>v1.0.8</b><span>Move links, calculate and merge notes</span><time datetime="2026-12-29">29 Dec 2026</time></summary><div class="entry"><p>Drag a link between words or next to another link. Type 3. and a space to resume a list. Type 3450 - 2850 = to calculate. Shift-click notes and choose Merge to make a combined copy.</p><button class="snap" type="button"><img loading="lazy" src="move.png" alt="Link between words"><span>Move a link</span></button><button class="snap" type="button"><img loading="lazy" src="math.png" alt="Inline arithmetic"><span>Calculate inline</span></button><a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.8">Full release notes ↗</a></div></details>
+ <p class="fineprint">Dates follow the in-app roadmap. Versions 0 through 0.3 were reconstructed from early development records. Screenshots illustrate features from different releases.</p></div>
+ <div><div id="changes"><details id="v1.0.8"><summary><b>v1.0.8</b><span>Move links, calculate and merge notes</span><time datetime="2026-12-29">29 Dec 2026</time></summary><div class="entry"><p>Drag a link between words or next to another link. Type 3. and a space to resume a list. Type 3450 - 2850 = to calculate. Shift-click notes and choose Merge to make a combined copy.</p><button class="snap" type="button"><img loading="lazy" src="move.png" alt="Link between words"><span>Move a link</span></button><button class="snap" type="button"><img loading="lazy" src="math.png" alt="Inline arithmetic"><span>Calculate inline</span></button><a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.8">Full release notes ↗</a><button class="snap" type="button"><img loading="lazy" src="merge.png" alt="A merged copy with original section headings, checklist and image"><span>Merge selected notes</span></button></div></details>
 <details id="v1.0.7"><summary><b>v1.0.7</b><span>Paste links in place and move notes together</span><time datetime="2026-12-29">29 Dec 2026</time></summary><div class="entry"><p>Paste a link into a note and keep typing just before it. Double-click a blank spot on a floating header to roll up or reopen the note. Hold Shift and drag a header to move snapped neighbors together.</p><button class="snap" type="button"><img loading="lazy" src="inline.png" alt="Link placed beside text"><span>Paste a link in place</span></button><button class="snap" type="button"><img loading="lazy" src="rolled.png" alt="Collapsed floating note"><span>Roll up a note</span></button><a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.7">Full release notes ↗</a></div></details>
 <details id="v1.0.6"><summary><b>v1.0.6</b><span>A reminder before the deadline</span><time datetime="2026-12-29">29 Dec 2026</time></summary><div class="entry"><p>Set a reminder for Thursday and keep Friday as the deadline. Remind me later moves the alert. Change deadline moves the due date. Floating graph paper now has the same tape as the board.</p><p>Update all synced PCs before setting independent alerts.</p><button class="snap" type="button"><img loading="lazy" src="deadline.png" alt="Task date picker"><span>Set a separate reminder</span></button><button class="snap" type="button"><img loading="lazy" src="tape.png" alt="Floating graph paper"><span>Graph paper on the desktop</span></button><a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.6">Full release notes ↗</a></div></details>
 <details id="v1.0.5"><summary><b>v1.0.5</b><span>Paper grain and easier lists</span><time datetime="2026-12-29">29 Dec 2026</time></summary><div class="entry"><p>Adjust paper grain as you watch it change. Apply it to the app, notes or both. Use Backspace to remove a new list marker, Enter to resume, and Tab or Shift+Tab to change indentation.</p><p>Try 25% on notes only. Choose 50% on both surfaces for the original texture.</p><button class="snap" type="button"><img loading="lazy" src="intensity.png" width="1220" height="820" alt="Paper grain controls"><span>Adjusting grain in Appearance</span></button><a href="https://github.com/alazycomputer/Trace-Releases/releases/tag/v1.0.5">Full release notes ↗</a></div></details>
@@ -186,5 +230,5 @@
 <footer class="limit"><a class="brand" href="./"><img src="trace.svg" width="27" height="27" alt="">Trace</a>
 <span>By <a href="https://github.com/alazycomputer">aLazyComputer</a></span>
 <a href="https://github.com/alazycomputer/Trace-Releases">GitHub ↗</a><a href="https://github.com/alazycomputer/Trace-Releases/issues">Feedback ↗</a><a href="hand-license.txt">Font license</a></footer>
-<script src="site.js"></script>
+<script src="site.js?v=108-tour"></script>
 </body></html>
