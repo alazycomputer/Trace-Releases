@@ -211,7 +211,7 @@ button:focus-visible,.pile:focus-visible{outline:3px solid #418fff;outline-offse
 .tryCopy{width:38%}
 .tryView{width:56%;min-width:0}
 #latest [hidden]{display:none}
-.tryChoices{flex-wrap:wrap;background:#edf3fb;padding:4px;border-radius:13px;gap:2px}
+.tryChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#edf3fb;padding:4px;border-radius:13px;gap:2px}
 .tryChoices button,#tryNumber,.tryView button{font:inherit;color:inherit;cursor:pointer;background:none;border:none}
 .tryChoices button{flex:1;font-size:14px;font-weight:600;border-radius:10px;color:var(--muted);padding:9px 5px}
 .tryChoices button:hover,#tryNumber:hover{color:var(--accent);background:#f6faff}
