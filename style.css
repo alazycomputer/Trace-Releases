@@ -211,7 +211,7 @@ button:focus-visible,.pile:focus-visible{outline:3px solid #418fff;outline-offse
 .tryCopy{width:38%}
 .tryView{width:56%;min-width:0}
 #latest [hidden]{display:none}
-.tryChoices{background:#edf3fb;padding:4px;border-radius:13px;gap:2px}
+.tryChoices{flex-wrap:wrap;background:#edf3fb;padding:4px;border-radius:13px;gap:2px}
 .tryChoices button,#tryNumber,.tryView button{font:inherit;color:inherit;cursor:pointer;background:none;border:none}
 .tryChoices button{flex:1;font-size:14px;font-weight:600;border-radius:10px;color:var(--muted);padding:9px 5px}
 .tryChoices button:hover,#tryNumber:hover{color:var(--accent);background:#f6faff}
@@ -231,3 +231,8 @@ button:focus-visible,.pile:focus-visible{outline:3px solid #418fff;outline-offse
 #nextNumber{color:#115dd1;white-space:pre}
 #tryNumber{color:#125ecb;background:#edf5ff;border-radius:9px;padding:9px 15px;font-weight:600}
 @media(max-width:850px){#latest{padding:44px 0}.newHeading,.tryRow{display:block}.newHeading h2{margin-bottom:12px}.newHeading{margin-bottom:20px}.tryCopy,.tryView{width:100%}.tryView{margin-top:24px}.tryCopy h3{margin-top:20px}.trySum div{font-size:18px;gap:6px}.tryChoices button{font-size:13px}.tryPaper>div{width:78%}}
+
+.tryView .insertPreview{background:linear-gradient(135deg,#edf4ff,#d9e5f5);padding:26px;border-radius:20px}
+.tryView .insertPreview img{display:block;width:min(100%,344px);aspect-ratio:auto;height:auto;margin:auto;border-radius:10px;box-shadow:0 14px 34px #16365a26,0 2px 5px #16365a1a}
+.tryView .snap[hidden]{display:none}
+@media(max-width:420px){.tryChoices button{font-size:13px;padding:9px 3px}}
